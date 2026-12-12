@@ -1,4 +1,4 @@
-// Task 3: source data for the team directory.
+
 export const teamMembers = [
   {
     id: 101,
